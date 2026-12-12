@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- Security Policy & Hardening -->
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none';"
+    />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+    <meta name="theme-color" content="#09090b" />
+
+    <!-- Primary SEO Meta Tags -->
+    <title>OpsQuest — Interactive DevOps Roadmap &amp; Tool Mastery Game for Software Engineers</title>
+    <meta
+      name="description"
+      content="Transition from Software Engineer to DevOps Engineer through an interactive RPG roadmap. Learn Linux, Docker, CI/CD, Terraform, Kubernetes, Observability, and DevSecOps tools, when to use each tool, and practice 3 AM incident triage."
+    />
+    <meta
+      name="keywords"
+      content="DevOps roadmap, software engineer to DevOps, DevOps learning game, Docker vs Kubernetes, Terraform vs Ansible, CI/CD pipeline game, DevOps tools guide, SRE training, DevSecOps roadmap"
+    />
+    <meta name="author" content="OpsQuest" />
+    <meta
+      name="robots"
+      content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1"
+    />
+    <link rel="canonical" href="https://opsquest.dev/" />
+
+    <!-- Open Graph / Social Sharing -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="OpsQuest" />
+    <meta property="og:url" content="https://opsquest.dev/" />
+    <meta
+      property="og:title"
+      content="OpsQuest — Interactive DevOps Roadmap &amp; Tool Mastery Game for Software Engineers"
+    />
+    <meta
+      property="og:description"
+      content="Level up from App Dev to SRE Guardian. Master the 7-stage DevOps transition roadmap, 30+ DevOps tools and when to use them, CI/CD pipeline ordering, and live production incident simulations."
+    />
+    <meta property="og:image" content="https://opsquest.dev/og-card.svg" />
+    <meta property="og:image:alt" content="OpsQuest SWE to DevOps RPG Roadmap and Tool Codex" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="OpsQuest — Interactive DevOps Roadmap for Software Engineers"
+    />
+    <meta
+      name="twitter:description"
+      content="Gamified DevOps transition roadmap: Linux, Containers, CI/CD, Terraform IaC, Kubernetes, Observability &amp; Incident Triage."
+    />
+    <meta name="twitter:image" content="https://opsquest.dev/og-card.svg" />
+
+    <!-- Icons & PWA Manifest -->
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+
+    <!-- Structured Data (JSON-LD) for Fast Search Engine Indexing -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebApplication",
+            "name": "OpsQuest",
+            "url": "https://opsquest.dev/",
+            "applicationCategory": "EducationalApplication",
+            "operatingSystem": "Any",
+            "browserRequirements": "Requires JavaScript",
+            "description": "An interactive frontend RPG game helping software engineers transition into DevOps through a 7-stage roadmap, 30+ tool comparisons, pipeline building, and incident triage.",
+            "offers": {
+              "@type": "Offer",
+              "price": "0",
+              "priceCurrency": "USD"
+            }
+          },
+          {
+            "@type": "Course",
+            "name": "Software Engineer to DevOps Transition Roadmap",
+            "description": "A structured 7-stage DevOps learning path bridging software engineering concepts to Linux, GitOps, Docker, CI/CD, Terraform, Kubernetes, and SRE observability.",
+            "provider": {
+              "@type": "Organization",
+              "name": "OpsQuest",
+              "url": "https://opsquest.dev/"
+            },
+            "educationalLevel": "Intermediate to Advanced",
+            "teaches": [
+              "Linux & Networking Foundations",
+              "GitOps & Artifact Management",
+              "Docker & Container Isolation",
+              "CI/CD Automation with GitHub Actions and ArgoCD",
+              "Infrastructure as Code with Terraform and Ansible",
+              "Kubernetes Orchestration & Helm",
+              "Observability, SRE & DevSecOps"
+            ]
+          },
+          {
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "How can a software engineer transition to DevOps?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Start by mastering Linux, shell scripting, and networking fundamentals, then learn containerization with Docker, CI/CD automation, Infrastructure as Code with Terraform, Kubernetes orchestration, and observability with Prometheus and Grafana."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "When should you use Terraform vs Ansible?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Use Terraform for declarative infrastructure provisioning (creating VPCs, clusters, and cloud databases with tracked state). Use Ansible for procedural configuration management and software setup inside existing VMs or servers."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "When should you use Docker Compose vs Kubernetes?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Use Docker Compose for local development, integration testing, and simple single-host deployments. Use Kubernetes when you need multi-node high availability, automated scaling, self-healing rollouts, and enterprise traffic routing."
+                }
+              }
+            ]
+          }
+        ]
+      }
+    </script>
+
+    <!-- Minimal critical shell styles for zero-CLS instant boot skeleton -->
+    <style>
+      body {
+        margin: 0;
+        background-color: #fafafa;
+        color: #09090b;
+        font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      }
+      .boot-shell {
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        padding: 24px;
+        text-align: center;
+      }
+      .boot-badge {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        padding: 6px 14px;
+        border-radius: 9999px;
+        border: 1px solid rgba(157, 23, 77, 0.35);
+        background: rgba(157, 23, 77, 0.08);
+        color: #9d174d;
+        font-size: 13px;
+        font-weight: 700;
+        margin-bottom: 16px;
+      }
+      .boot-bar {
+        width: 240px;
+        height: 6px;
+        border-radius: 9999px;
+        background: #e4e4e7;
+        overflow: hidden;
+        margin-top: 20px;
+      }
+      .boot-bar-fill {
+        width: 45%;
+        height: 100%;
+        background: linear-gradient(90deg, #09090b, #be185d);
+        animation: boot-slide 1.1s ease-in-out infinite alternate;
+      }
+      @keyframes boot-slide {
+        from { transform: translateX(-20%); }
+        to { transform: translateX(130%); }
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root">
+      <div class="boot-shell" role="status" aria-live="polite">
+        <div class="boot-badge">OpsQuest // SWE -&gt; DevOps Transition RPG</div>
+        <h1 style="margin: 0 0 8px; font-size: 28px; font-weight: 800; letter-spacing: -0.02em; color: #09090b;">
+          Booting DevOps Control Plane...
+        </h1>
+        <p style="margin: 0; color: #52525b; font-size: 15px; max-width: 460px;">
+          Loading the 7-stage DevOps roadmap, tool decision matrix, and incident simulator.
+        </p>
+        <div class="boot-bar" aria-hidden="true">
+          <div class="boot-bar-fill"></div>
+        </div>
+        <noscript>
+          <section style="margin-top: 32px; max-width: 680px; text-align: left; color: #27272a;">
+            <h2>DevOps Transition Roadmap for Software Engineers</h2>
+            <p>
+              OpsQuest requires JavaScript to run interactive quizzes, CI/CD pipeline builders, and
+              production incident simulations. Enable JavaScript to play, or explore the curriculum:
+            </p>
+            <ul>
+              <li>Stage 1: Linux, Shell &amp; Networking Foundations (Bash, systemd, curl, ss, DNS/TLS)</li>
+              <li>Stage 2: GitOps Workflows &amp; Artifacts (Trunk-based Dev, SemVer, OCI Registries)</li>
+              <li>Stage 3: Containers &amp; Runtime Isolation (Docker, Multi-stage builds, Compose)</li>
+              <li>Stage 4: CI/CD Automation &amp; Delivery (GitHub Actions, GitLab CI, ArgoCD)</li>
+              <li>Stage 5: Cloud &amp; Infrastructure as Code (Terraform, Ansible, IAM, VPCs)</li>
+              <li>Stage 6: Container Orchestration (Kubernetes, Helm, Ingress, HPA)</li>
+              <li>Stage 7: Observability, SRE &amp; DevSecOps (Prometheus, Grafana, OpenTelemetry, Trivy, Vault)</li>
+            </ul>
+          </section>
+        </noscript>
+      </div>
+    </div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

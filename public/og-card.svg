@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" fill="none">
+  <rect width="1200" height="630" fill="#fafafa"/>
+  <g opacity="0.08" stroke="#09090b" stroke-width="1">
+    <path d="M0 120H1200M0 240H1200M0 360H1200M0 480H1200"/>
+    <path d="M160 0V630M360 0V630M560 0V630M760 0V630M960 0V630"/>
+  </g>
+  <rect x="72" y="72" width="1056" height="486" rx="28" fill="#ffffff" stroke="#09090b" stroke-width="2.5"/>
+  <rect x="120" y="128" width="230" height="40" rx="20" fill="#be185d"/>
+  <text x="235" y="154" text-anchor="middle" fill="#ffffff" font-family="system-ui, -apple-system, sans-serif" font-size="18" font-weight="700">SWE -&gt; DEVOPS RPG</text>
+  <text x="120" y="250" fill="#09090b" font-family="system-ui, -apple-system, sans-serif" font-size="68" font-weight="800">OpsQuest</text>
+  <text x="120" y="316" fill="#27272a" font-family="system-ui, -apple-system, sans-serif" font-size="34" font-weight="600">Interactive DevOps Transition Roadmap &amp; Tool Mastery Game</text>
+  <text x="120" y="378" fill="#52525b" font-family="system-ui, -apple-system, sans-serif" font-size="24">Master Linux, Docker, CI/CD, Terraform, Kubernetes &amp; SRE through missions &amp; incident triage.</text>
+  <g transform="translate(120, 440)">
+    <rect width="180" height="52" rx="12" fill="#09090b"/>
+    <text x="90" y="33" text-anchor="middle" fill="#ffffff" font-family="monospace" font-size="20" font-weight="700">7 Stages</text>
+    <rect x="200" width="220" height="52" rx="12" fill="#be185d"/>
+    <text x="310" y="33" text-anchor="middle" fill="#ffffff" font-family="monospace" font-size="20" font-weight="700">26+ DevOps Tools</text>
+    <rect x="440" width="240" height="52" rx="12" fill="#ffffff" stroke="#09090b" stroke-width="2"/>
+    <text x="560" y="33" text-anchor="middle" fill="#09090b" font-family="monospace" font-size="20" font-weight="700">Incident Simulator</text>
+  </g>
+</svg>
