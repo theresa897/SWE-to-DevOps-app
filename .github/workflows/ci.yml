@@ -51,7 +51,7 @@ jobs:
         run: echo "$TOKEN" | docker login ghcr.io -u "$GITHUB_ACTOR" --password-stdin
 
       - name: Build the image with two tags
-        run: docker build -t "$IMAGE:latest" -t "$IMAGE:$SHA" .
+        run: docker build --label "org.opencontainers.image.source=https://github.com/${{ github.repository }}" -t "$IMAGE:latest" -t "$IMAGE:$SHA" .
 
       - name: Publish the image
         run: docker push --all-tags "$IMAGE"  
