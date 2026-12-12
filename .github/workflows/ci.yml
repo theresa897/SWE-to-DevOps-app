@@ -31,3 +31,27 @@ jobs:
 
       - name: Build Docker image
         run: docker build -t software-to-devops-app .
+  publish:
+    needs: test-and-build
+    if: github.event_name == 'push'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      packages: write
+    env:
+      IMAGE: ghcr.io/theresa897/swe-to-devops-app
+      SHA: ${{ github.sha }}
+    steps:
+      - name: Get the code
+        uses: actions/checkout@v4
+
+      - name: Log in to GitHub Container Registry
+        env:
+          TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: echo "$TOKEN" | docker login ghcr.io -u "$GITHUB_ACTOR" --password-stdin
+
+      - name: Build the image with two tags
+        run: docker build -t "$IMAGE:latest" -t "$IMAGE:$SHA" .
+
+      - name: Publish the image
+        run: docker push --all-tags "$IMAGE"  
